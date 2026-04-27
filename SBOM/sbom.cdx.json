@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://wayland.freedesktop.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "wayland",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "wayland"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.24.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2205285bb411af1c82b9e0b357815c53cf49b2123953bda5271c68c4a2887ceb"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c9b649a92f775a3aa30194ad4a61e700e88121cdcb259133429bdb52c459af9e"
+        }
+      ],
+      "purl": "pkg:rpm/wayland@1.24.0-1",
+      "type": "library",
+      "version": "1.24.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "82892487a01ad67b334eca83b54317a7c86a03a89cfadacfef5211f11a5d0536"
+        }
+      ],
+      "name": "wayland-1.24.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://gitlab.freedesktop.org/wayland/wayland/-/releases/1.24.0/downloads/wayland-1.24.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "wayland-1.24.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://wayland.freedesktop.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "wayland",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "wayland"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.24.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2205285bb411af1c82b9e0b357815c53cf49b2123953bda5271c68c4a2887ceb"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c9b649a92f775a3aa30194ad4a61e700e88121cdcb259133429bdb52c459af9e"
+        }
+      ],
+      "purl": "pkg:rpm/wayland@1.24.0-1",
+      "type": "library",
+      "version": "1.24.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:wayland:wayland:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "expat-devel",
+      "gcc",
+      "libffi-devel",
+      "libxml2-devel",
+      "make",
+      "meson",
+      "ninja-build",
+      "pkgconfig"
+    ],
+    "Requires": [
+      "libffi",
+      "libwayland-client = 1.24.0-1",
+      "libwayland-cursor = 1.24.0-1",
+      "libwayland-egl = 1.24.0-1",
+      "libwayland-server = 1.24.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/wayland@1.24.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "c9b649a92f775a3aa30194ad4a61e700e88121cdcb259133429bdb52c459af9e",
+  "metadata_format": 2,
+  "package_dir": "wayland",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/wayland.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "wayland-1.24.0.tar.xz",
+        "gost12": "903dd8b80dad2c06f7c4f0f6f6aabaedb5379e970f9ffea3ce9b57bb3ac43d8a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "wayland-1.24.0.tar.xz",
+        "remote_url": "https://gitlab.freedesktop.org/wayland/wayland/-/releases/1.24.0/downloads/wayland-1.24.0.tar.xz",
+        "sha256": "82892487a01ad67b334eca83b54317a7c86a03a89cfadacfef5211f11a5d0536",
+        "size": 241764,
+        "token": "https://gitlab.freedesktop.org/wayland/wayland/-/releases/1.24.0/downloads/wayland-1.24.0.tar.xz",
+        "wanted": "wayland-1.24.0.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.24.0-1",
+    "gost12": "7c5fee40e25b9d1606feac02a33c362c3691b5cabd973fe7b30331aaa41ff4cf",
+    "license": "MIT",
+    "name_tag": "wayland",
+    "preprocessed_sha256": "ecad627b8fbd60334b2c9629e806add9f92a2eb185d6d3afe9ea4f507c3fbee0",
+    "release": "1",
+    "sha256": "2205285bb411af1c82b9e0b357815c53cf49b2123953bda5271c68c4a2887ceb",
+    "summary": "Wayland display protocol",
+    "url": "http://wayland.freedesktop.org",
+    "version": "1.24.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "gitlab.freedesktop.org",
+      "wayland.freedesktop.org"
+    ]
+  }
+}
